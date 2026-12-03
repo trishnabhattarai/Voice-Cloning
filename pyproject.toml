@@ -1,0 +1,18 @@
+[project]
+name = "voice-cloning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "huggingface-hub>=2.5.0",
+    "ipython>=9.19.1",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+    "pyannote-audio>=4.1.1",
+    "scipy>=1.17.1",
+    "soundfile>=0.14.0",
+    "torch>=2.15.0",
+    "torchaudio>=2.11.1",
+    "torchcodec>=0.17.0",
+]
